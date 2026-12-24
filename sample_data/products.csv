@@ -1,0 +1,6 @@
+product_id,product_name,store,source,price_selector,currency
+aurora-desk-lamp,Aurora Desk Lamp,Maple & Main Home Store,aurora_desk_lamp.html,.price-current,USD
+nimbus-electric-kettle, Nimbus Electric Kettle ,Maple & Main Home Store,nimbus_electric_kettle.html,#price,usd
+
+orbit-ergonomic-chair,Orbit Ergonomic Chair,Maple & Main Home Store,orbit_ergonomic_chair.html,[data-price],USD
+halo-standing-desk,,Maple & Main Home Store,halo_standing_desk.html,.price,USD
